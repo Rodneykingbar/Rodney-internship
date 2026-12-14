@@ -8,6 +8,7 @@ import TopSellers from "../components/home/TopSellers";
 import axios from "axios";
 
 const Home = () => {
+  //From main NEEDED
 
   const [hCLoading, setHCLoading] = useState(true);
   const [nILoading, setNILoading] = useState(true);
