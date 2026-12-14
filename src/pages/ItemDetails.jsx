@@ -1,8 +1,6 @@
 import React, { useEffect, useState } from "react";
 import EthImage from "../images/ethereum.svg";
 import { Link, useParams } from "react-router-dom";
-import AuthorImage from "../images/author_thumbnail.jpg";
-import nftImage from "../images/nftImage.jpg";
 import axios from "axios";
 import Skeleton from "../components/UI/Skeleton";
 
@@ -21,6 +19,7 @@ const fetch = async () => {
     const response = await axios.get(url, { signal });
     if (!signal.aborted) {
       setData(response.data);
+      setLoading(false)
     }
   } catch (error) {
     if (!signal.aborted) console.error("Error fetching Author items:", error);
@@ -28,7 +27,7 @@ const fetch = async () => {
 };
 
 fetch();
-  }, []);
+  }, [url]);
 
   return (
     <div id="wrapper">
@@ -37,7 +36,7 @@ fetch();
         <section aria-label="section" className="mt90 sm-mt-0">
           <div className="container">
             <div className="row">
-              {loading ? (<div className="col-md-6 text-center">
+              {!loading ? (<div className="col-md-6 text-center">
                 <img
                   src={data.nftImage}
                   className="img-fluid img-rounded mb-sm-30 nft-image"

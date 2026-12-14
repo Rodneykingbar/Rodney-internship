@@ -11,8 +11,6 @@ import axios from "axios";
 
 
 const Home = () => {
-  //any comment
-  
 
   const [hCLoading, setHCLoading] = useState(true);
   const [nILoading, setNILoading] = useState(true);

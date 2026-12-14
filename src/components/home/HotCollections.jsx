@@ -1,7 +1,5 @@
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
-import AuthorImage from "../../images/author_thumbnail.jpg";
-import nftImage from "../../images/nftImage.jpg";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -40,7 +38,6 @@ const HotCollections = ({ data, setData, loading}) => {
     speed: 500,
     slidesToShow: 3,
     slidesToScroll: 1,
-    speed: 500,
     waitforAnimate: false,
     nextArrow: <SampleNextArrow />,
     prevArrow: <SamplePrevArrow />,
