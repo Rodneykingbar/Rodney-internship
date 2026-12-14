@@ -7,7 +7,12 @@ import NewItems from "../components/home/NewItems";
 import TopSellers from "../components/home/TopSellers";
 import axios from "axios";
 
+
+
+
 const Home = () => {
+  //any comment
+  
 
   const [hCLoading, setHCLoading] = useState(true);
   const [nILoading, setNILoading] = useState(true);
@@ -47,14 +52,16 @@ const Home = () => {
     }
      
     fetchSection("hotCollections", setHCData, setHCLoading)
-    fetchSection("hotCollections", setNIData, setNILoading)
-    fetchSection("hotCollections", setTSData, setTSLoading)
+    fetchSection("newItems", setNIData, setNILoading)
+    fetchSection("topSellers", setTSData, setTSLoading)
     
     return () => controller.abort()
   },[]);
   return (
     <div id="wrapper">
-      <div className="no-bottom no-top" id="content">
+      <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="no-bottom no-top" id="content">
         <div id="top"></div>
         <Landing />
         <LandingIntro />

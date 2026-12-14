@@ -4,11 +4,21 @@ import Logo from "../images/Ultraverse.png";
 
 const Footer = () => {
   return (
-    <footer className="footer-light">
-      <div className="container">
-        <div className="row">
-          <div className="col-md-3 col-sm-6 col-xs-1">
-            <div className="widget">
+    <footer data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="footer-light">
+      <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="container">
+        <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="row">
+          <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="col-md-3 col-sm-6 col-xs-1">
+            <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="widget">
               <h5>Marketplace</h5>
               <ul>
                 <li>
@@ -44,8 +54,12 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="col-md-3 col-sm-6 col-xs-1">
-            <div className="widget">
+          <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="col-md-3 col-sm-6 col-xs-1">
+            <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="widget">
               <h5>Resources</h5>
               <ul>
                 <li>
@@ -81,8 +95,12 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="col-md-3 col-sm-6 col-xs-1">
-            <div className="widget">
+          <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="col-md-3 col-sm-6 col-xs-1">
+            <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="widget">
               <h5>Community</h5>
               <ul>
                 <li>
@@ -118,8 +136,12 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="col-md-3 col-sm-6 col-xs-1">
-            <div className="widget">
+          <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="col-md-3 col-sm-6 col-xs-1">
+            <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="widget">
               <h5>Newsletter</h5>
               <p>
                 Signup for our newsletter to get the latest news in your inbox.
@@ -131,7 +153,9 @@ const Footer = () => {
                 method="post"
                 name="form_subscribe"
               >
-                <div className="col text-center">
+                <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="col text-center">
                   <input
                     className="form-control"
                     id="txt_subscribe"
@@ -142,16 +166,20 @@ const Footer = () => {
                   <Link to="#" className="no-cursor" id="btn-subscribe">
                     <i className="arrow_right bg-color-secondary"></i>
                   </Link>
-                  <div className="clearfix"></div>
+                  <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="clearfix"></div>
                 </div>
               </form>
-              <div className="spacer-10"></div>
+              <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="spacer-10"></div>
               <small>Your email is safe with us. We don't spam.</small>
             </div>
           </div>
         </div>
       </div>
-      <div className="subfooter">
+      <div  className="subfooter">
         <div className="container">
           <div className="row">
             <div className="col-md-12">
