@@ -11,6 +11,12 @@ import axios from "axios";
 
 
 const Home = () => {
+<<<<<<< HEAD
+=======
+  //any comment
+  
+  //From main NEEDED
+>>>>>>> 8e7aa4940b67e662037ddefc80cb23886c9b39ea
 
   const [hCLoading, setHCLoading] = useState(true);
   const [nILoading, setNILoading] = useState(true);
