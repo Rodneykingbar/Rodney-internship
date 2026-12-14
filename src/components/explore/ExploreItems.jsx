@@ -1,7 +1,5 @@
 import React, {useState} from "react";
 import { Link } from "react-router-dom";
-import AuthorImage from "../../images/author_thumbnail.jpg";
-import nftImage from "../../images/nftImage.jpg";
 import Countdown from "../utils/Countdown";
 import Skeleton from "../UI/Skeleton";
 
@@ -21,7 +19,9 @@ const ExploreItems = ({data = [], likedItems, loading, likesLoading, priceHighTo
   const isLoading = filter === "likesHighToLow" ? likesLoading : loading;
   return (
     <>
-      <div>
+      <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" >
         <select id="filter-items" defaultValue="" onChange={(event) => {
           setFilter(event.target.value)
           setVisibleCount(8)
@@ -38,7 +38,9 @@ const ExploreItems = ({data = [], likedItems, loading, likesLoading, priceHighTo
           className="d-item col-lg-3 col-md-6 col-sm-6 col-xs-12"
           style={{ display: "block", backgroundSize: "cover" }}
         >
-          <div className="nft__item">
+          <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item">
             <div className="author_list_pp">
               <Link
                 to={`/author/${item.authorId}`}
@@ -54,21 +56,29 @@ const ExploreItems = ({data = [], likedItems, loading, likesLoading, priceHighTo
                   )
                   : (null)}
 
-            <div className="nft__item_wrap">
-              <div className="nft__item_extra">
-                <div className="nft__item_buttons">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_wrap">
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_extra">
+                <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_buttons">
                   <button>Buy Now</button>
-                  <div className="nft__item_share">
+                  <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_share">
                     <h4>Share</h4>
-                    <a href="" target="_blank" rel="noreferrer">
+                    <span aria-hidden="true">
                       <i className="fa fa-facebook fa-lg"></i>
-                    </a>
-                    <a href="" target="_blank" rel="noreferrer">
+                    </span>
+                    <span aria-hidden="true">
                       <i className="fa fa-twitter fa-lg"></i>
-                    </a>
-                    <a href="">
+                    </span>
+                    <span aria-hidden="true">
                       <i className="fa fa-envelope fa-lg"></i>
-                    </a>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -76,21 +86,33 @@ const ExploreItems = ({data = [], likedItems, loading, likesLoading, priceHighTo
                 <img src={item.nftImage} className="lazy nft__item_preview" alt="" />
               </Link>
             </div>
-            <div className="nft__item_info">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_info">
               <Link to={`/item-details/${item.nftId}`}>
                 <h4>{item.title}</h4>
               </Link>
-              <div className="nft__item_price">{item.price} ETH</div>
-              <div className="nft__item_like">
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_price">{item.price} ETH</div>
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_like">
                 <i className="fa fa-heart"></i>
                 <span>{item.likes}</span>
               </div>
             </div>
           </div>
         </div>
-      ))) : (<div className="container">
-              <div className="row">
-                <div className="col-lg-12 m-2 skeleton-row">
+      ))) : (<div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="container">
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="row">
+                <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="col-lg-12 m-2 skeleton-row">
                   <Skeleton
                     skeleton-box
                     width="350px"

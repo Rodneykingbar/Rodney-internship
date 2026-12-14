@@ -3,7 +3,6 @@ import { useParams } from "react-router-dom";
 import AuthorBanner from "../images/author_banner.jpg";
 import AuthorItems from "../components/author/AuthorItems";
 import { Link } from "react-router-dom";
-import AuthorImage from "../images/author_thumbnail.jpg";
 import axios from "axios";
 
 const Author = () => {
@@ -26,6 +25,7 @@ const fetch = async () => {
     if (!signal.aborted) {
       setData(response.data);
       setFollowers(response.data.followers);
+      setLoading(false)
     }
   } catch (error) {
     if (!signal.aborted) console.error("Error fetching Author items:", error);
@@ -34,7 +34,7 @@ const fetch = async () => {
 
 fetch()
 
-  }, [])
+  }, [url])
   function follow() {
     if (!following) {
     setFollowers(followers + 1)

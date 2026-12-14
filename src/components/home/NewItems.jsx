@@ -1,7 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import AuthorImage from "../../images/author_thumbnail.jpg";
-import nftImage from "../../images/nftImage.jpg";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -12,7 +10,9 @@ import Countdown from "../utils/Countdown";
 function SampleNextArrow(props) {
   const { className, style, onClick } = props;
   return (
-    <div
+    <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out"
       className={className}
       style={{ ...style, display: "block", borderRadius: "50%", }}
       onClick={onClick}
@@ -23,7 +23,9 @@ function SampleNextArrow(props) {
   function SamplePrevArrow(props) {
   const { className, style, onClick } = props;
   return (
-    <div
+    <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out"
       className={className}
       style={{ ...style, display: "block", borderRadius: "50%", }}
       onClick={onClick}
@@ -37,7 +39,6 @@ function SampleNextArrow(props) {
     speed: 500,
     slidesToShow: 3,
     slidesToScroll: 1,
-    speed: 500,
     waitforAnimate: false,
     nextArrow: <SampleNextArrow />,
     prevArrow: <SamplePrevArrow />,
@@ -55,13 +56,25 @@ function SampleNextArrow(props) {
 
 const NewItems = ({ data, loading}) => {
   return (
-    <section id="section-items" className="no-bottom">
-      <div className="container">
-        <div className="row">
-          <div className="col-lg-12">
-            <div className="text-center">
+    <section data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" id="section-items" className="no-bottom">
+      <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="container">
+        <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="row">
+          <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="col-lg-12">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="text-center">
               <h2>New Items</h2>
-              <div className="small-border bg-color-2"></div>
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="small-border bg-color-2"></div>
             </div>
           </div>
           {!loading ? (<Slider
@@ -76,8 +89,12 @@ const NewItems = ({ data, loading}) => {
                 className="col-lg-12 flex items-center justify-center mb-4"
                 key={item.id}
               >
-                <div className="nft__item">
-                  <div className="author_list_pp">
+                <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item">
+                  <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="author_list_pp">
                     <Link
                       to={`/author/${item.authorId}`}
                       data-bs-toggle="tooltip"
@@ -92,21 +109,29 @@ const NewItems = ({ data, loading}) => {
                     <Countdown time={item.expiryDate} />
                   )
                   : (null)}
-                  <div className="nft__item_wrap">
-                    <div className="nft__item_extra">
-                      <div className="nft__item_buttons">
+                  <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_wrap">
+                    <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_extra">
+                      <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_buttons">
                         <button>Buy Now</button>
-                        <div className="nft__item_share">
+                        <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="nft__item_share">
                           <h4>Share</h4>
-                          <a href="" target="_blank" rel="noreferrer">
+                          <span aria-hidden="true">
                             <i className="fa fa-facebook fa-lg"></i>
-                          </a>
-                          <a href="" target="_blank" rel="noreferrer">
+                          </span>
+                          <span aria-hidden="true">
                             <i className="fa fa-twitter fa-lg"></i>
-                          </a>
-                          <a href="">
+                          </span>
+                          <span aria-hidden="true">
                             <i className="fa fa-envelope fa-lg"></i>
-                          </a>
+                          </span>
                         </div>
                       </div>
                     </div>
@@ -119,12 +144,18 @@ const NewItems = ({ data, loading}) => {
                       />
                     </Link>
                   </div>
-                  <div className="nft__item_info">
+                  <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_info">
                     <Link to={`/item-details/${item.nftId}`}>
                       <h4>{item?.title}</h4>
                     </Link>
-                    <div className="nft__item_price">3.08 ETH</div>
-                    <div className="nft__item_like">
+                    <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_price">3.08 ETH</div>
+                    <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="nft__item_like">
                       <i className="fa fa-heart"></i>
                       <span>{item.likes}</span>
                     </div>
@@ -134,9 +165,15 @@ const NewItems = ({ data, loading}) => {
               
             ))}
           </Slider>) : (
-            <div className="container">
-              <div className="row">
-                <div className="col-lg-12 mb-4 skeleton-row">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="container">
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="row">
+                <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="col-lg-12 mb-4 skeleton-row">
                   <Skeleton
                     skeleton-box
                     width="350px"

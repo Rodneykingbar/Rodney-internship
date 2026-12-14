@@ -80,30 +80,52 @@ const Explore = () => {
 
 
   return (
-    <div id="wrapper">
-      <div className="no-bottom no-top" id="content">
-        <div id="top"></div>
+    <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" id="wrapper">
+      <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="no-bottom no-top" id="content">
+        <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" id="top"></div>
 
         <section
           id="subheader"
           className="text-light"
           style={{ background: `url("${SubHeader}") top` }}
         >
-          <div className="center-y relative text-center">
-            <div className="container">
-              <div className="row">
-                <div className="col-md-12 text-center">
+          <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="center-y relative text-center">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="container">
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="row">
+                <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="col-md-12 text-center">
                   <h1>Explore</h1>
                 </div>
-                <div className="clearfix"></div>
+                <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="clearfix"></div>
               </div>
             </div>
           </div>
         </section>
 
-        <section aria-label="section">
-          <div className="container">
-            <div className="row">
+        <section data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" aria-label="section">
+          <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="container">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="row">
               <ExploreItems
                 data={data}
                 likedItems={likedItems}

@@ -1,15 +1,14 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import AuthorImage from "../../images/author_thumbnail.jpg";
-import nftImage from "../../images/nftImage.jpg";
 import Skeleton from "../UI/Skeleton";
+
 
 const AuthorItems = ({nfts = [], authorImage, loading}) => {
   return (
     <div className="de_tab_content">
       <div className="tab-1">
         <div className="row">
-          {loading ? nfts.map((item) => (
+          {!loading ? nfts.map((item) => (
             <div className="col-lg-3 col-md-6 col-sm-6 col-xs-12" key={item.nftId}>
               <div className="nft__item">
                 <div className="author_list_pp">
@@ -24,15 +23,15 @@ const AuthorItems = ({nfts = [], authorImage, loading}) => {
                       <button>Buy Now</button>
                       <div className="nft__item_share">
                         <h4>Share</h4>
-                        <a href="" target="_blank" rel="noreferrer">
+                        <span aria-hidden="true">
                           <i className="fa fa-facebook fa-lg"></i>
-                        </a>
-                        <a href="" target="_blank" rel="noreferrer">
+                        </span>
+                        <span aria-hidden="true">
                           <i className="fa fa-twitter fa-lg"></i>
-                        </a>
-                        <a href="">
+                        </span >
+                        <span aria-hidden="true">
                           <i className="fa fa-envelope fa-lg"></i>
-                        </a>
+                        </span>
                       </div>
                     </div>
                   </div>

@@ -1,21 +1,32 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import AuthorImage from "../../images/author_thumbnail.jpg";
 import Skeleton from "../UI/Skeleton";
 
 const TopSellers = ({data, loading}) => {
   return (
     <section id="section-popular" className="pb-5">
-      <div className="container">
-        <div className="row">
-          <div className="col-lg-12">
-            <div className="text-center">
+      <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="container">
+        <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="row">
+          <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="col-lg-12">
+            <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="text-center">
               <h2>Top Sellers</h2>
-              <div className="small-border bg-color-2"></div>
+              <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="small-border bg-color-2"></div>
             </div>
           </div>
-          <div className="col-md-12">
-            <ol className="author_list">
+          <div data-aos="fade-up" 
+    data-aos-duration="500" 
+    data-aos-easing="ease-in-out" className="col-md-12">
+            <ol className="author_list top-sellers-list">
               {!loading ? data.map((item) => (
                 <li key={item.id}>
                   <div className="author_list_pp">
@@ -28,8 +39,10 @@ const TopSellers = ({data, loading}) => {
                       <i className="fa fa-check"></i>
                     </Link>
                   </div>
-                  <div className="author_list_info">
-                    <Link to="/author">{item.authorName}</Link>
+                  <div data-aos="fade-up" 
+    data-aos-duration="1500" 
+    data-aos-easing="ease-in-out" className="author_list_info">
+                    <Link to={`/author/${item.authorId}`}>{item.authorName}</Link>
                     <span>{item.price} ETH </span>
                   </div>
                 </li> 
