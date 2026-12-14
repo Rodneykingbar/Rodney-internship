@@ -2,13 +2,14 @@ import React from "react";
 import { Link } from "react-router-dom";
 import AuthorImage from "../../images/author_thumbnail.jpg";
 import nftImage from "../../images/nftImage.jpg";
+import Skeleton from "../UI/Skeleton";
 
 const AuthorItems = ({nfts = [], authorImage, loading}) => {
   return (
     <div className="de_tab_content">
       <div className="tab-1">
         <div className="row">
-          {nfts.map((item) => (
+          {loading ? nfts.map((item) => (
             <div className="col-lg-3 col-md-6 col-sm-6 col-xs-12" key={item.nftId}>
               <div className="nft__item">
                 <div className="author_list_pp">
@@ -55,7 +56,71 @@ const AuthorItems = ({nfts = [], authorImage, loading}) => {
                 </div>
               </div>
             </div>
-          ))}
+          )): ((<div className="container">
+              <div className="row">
+                <div className="col-lg-12 m-2 skeleton-row">
+                  <Skeleton
+                    skeleton-box
+                    width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                  <Skeleton
+                    skeleton-box
+                    width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                  <Skeleton
+                    skeleton-box
+                   width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                  <Skeleton
+                    skeleton-box
+                   width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                </div>
+                <div className="col-lg-12 m-2 skeleton-row">
+                  <Skeleton
+                    skeleton-box
+                    width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                  <Skeleton
+                    skeleton-box
+                    width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                  <Skeleton
+                    skeleton-box
+                   width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                  <Skeleton
+                    skeleton-box
+                   width="350px"
+                    height="350px"
+                    borderRadius="5px"
+                    backgroundColor="#333"
+                  />
+                </div>
+                <div className="flex items-center justify-center"></div>
+              </div>
+            </div>))}
         </div>
       </div>
     </div>
